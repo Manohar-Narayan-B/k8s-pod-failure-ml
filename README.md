@@ -139,11 +139,4 @@ MIT License
 
 ---
 
-#  Author
-
-**Shahul Hussain**  
-B.Tech CSE (AI)
-
----
-
 # ⭐ If you like the project, give a ⭐ on GitHub!
